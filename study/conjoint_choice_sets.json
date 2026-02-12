@@ -1,0 +1,794 @@
+{
+  "attributes": {
+    "price": [
+      "$4.99",
+      "$8.99",
+      "$14.99"
+    ],
+    "appearance": [
+      "Plain/simple",
+      "Decorated",
+      "Elaborately decorated"
+    ],
+    "production_method": [
+      "Mass-produced",
+      "Hand-crafted in small batches"
+    ],
+    "ingredients": [
+      "Contains artificial colors/preservatives",
+      "No artificial colors/preservatives"
+    ],
+    "packaging": [
+      "Basic clear wrap",
+      "Branded box",
+      "Premium gift-style box"
+    ]
+  },
+  "n_tasks": 8,
+  "profiles_per_task": 3,
+  "n_versions": 4,
+  "include_none": false,
+  "total_profiles": 108,
+  "versions": [
+    {
+      "version": 1,
+      "balance_score": 0.75,
+      "choice_sets": [
+        [
+          {
+            "price": "$14.99",
+            "appearance": "Decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$4.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          }
+        ],
+        [
+          {
+            "price": "$4.99",
+            "appearance": "Decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$4.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$14.99",
+            "appearance": "Plain/simple",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Branded box"
+          }
+        ],
+        [
+          {
+            "price": "$14.99",
+            "appearance": "Decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          },
+          {
+            "price": "$14.99",
+            "appearance": "Plain/simple",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          }
+        ],
+        [
+          {
+            "price": "$4.99",
+            "appearance": "Decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          }
+        ],
+        [
+          {
+            "price": "$4.99",
+            "appearance": "Plain/simple",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Plain/simple",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$4.99",
+            "appearance": "Decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          }
+        ],
+        [
+          {
+            "price": "$14.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          },
+          {
+            "price": "$14.99",
+            "appearance": "Decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Plain/simple",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Branded box"
+          }
+        ],
+        [
+          {
+            "price": "$4.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$4.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$4.99",
+            "appearance": "Plain/simple",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Branded box"
+          }
+        ],
+        [
+          {
+            "price": "$8.99",
+            "appearance": "Decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          },
+          {
+            "price": "$14.99",
+            "appearance": "Decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$14.99",
+            "appearance": "Plain/simple",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Branded box"
+          }
+        ]
+      ]
+    },
+    {
+      "version": 2,
+      "balance_score": 0.5,
+      "choice_sets": [
+        [
+          {
+            "price": "$14.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$14.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          },
+          {
+            "price": "$4.99",
+            "appearance": "Decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          }
+        ],
+        [
+          {
+            "price": "$14.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$4.99",
+            "appearance": "Plain/simple",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$4.99",
+            "appearance": "Plain/simple",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          }
+        ],
+        [
+          {
+            "price": "$8.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          },
+          {
+            "price": "$4.99",
+            "appearance": "Plain/simple",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          }
+        ],
+        [
+          {
+            "price": "$4.99",
+            "appearance": "Plain/simple",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$14.99",
+            "appearance": "Decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          }
+        ],
+        [
+          {
+            "price": "$8.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          },
+          {
+            "price": "$14.99",
+            "appearance": "Decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          }
+        ],
+        [
+          {
+            "price": "$4.99",
+            "appearance": "Decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Plain/simple",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$14.99",
+            "appearance": "Plain/simple",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          }
+        ],
+        [
+          {
+            "price": "$8.99",
+            "appearance": "Plain/simple",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          },
+          {
+            "price": "$4.99",
+            "appearance": "Decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$4.99",
+            "appearance": "Plain/simple",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Branded box"
+          }
+        ],
+        [
+          {
+            "price": "$4.99",
+            "appearance": "Decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          },
+          {
+            "price": "$14.99",
+            "appearance": "Plain/simple",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$14.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          }
+        ]
+      ]
+    },
+    {
+      "version": 3,
+      "balance_score": 0.8333,
+      "choice_sets": [
+        [
+          {
+            "price": "$14.99",
+            "appearance": "Decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$14.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          },
+          {
+            "price": "$4.99",
+            "appearance": "Decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          }
+        ],
+        [
+          {
+            "price": "$14.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$4.99",
+            "appearance": "Decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          }
+        ],
+        [
+          {
+            "price": "$14.99",
+            "appearance": "Plain/simple",
+            "production_method": "Mass-produced",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          },
+          {
+            "price": "$4.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          }
+        ],
+        [
+          {
+            "price": "$4.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$4.99",
+            "appearance": "Plain/simple",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Plain/simple",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          }
+        ],
+        [
+          {
+            "price": "$8.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          },
+          {
+            "price": "$14.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Plain/simple",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          }
+        ],
+        [
+          {
+            "price": "$4.99",
+            "appearance": "Decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          },
+          {
+            "price": "$4.99",
+            "appearance": "Decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$14.99",
+            "appearance": "Decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Branded box"
+          }
+        ],
+        [
+          {
+            "price": "$8.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Plain/simple",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$14.99",
+            "appearance": "Decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Branded box"
+          }
+        ],
+        [
+          {
+            "price": "$4.99",
+            "appearance": "Plain/simple",
+            "production_method": "Mass-produced",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Plain/simple",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$14.99",
+            "appearance": "Decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          }
+        ]
+      ]
+    },
+    {
+      "version": 4,
+      "balance_score": 0.9167,
+      "choice_sets": [
+        [
+          {
+            "price": "$14.99",
+            "appearance": "Plain/simple",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Plain/simple",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$14.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Branded box"
+          }
+        ],
+        [
+          {
+            "price": "$14.99",
+            "appearance": "Plain/simple",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$4.99",
+            "appearance": "Decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Plain/simple",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          }
+        ],
+        [
+          {
+            "price": "$14.99",
+            "appearance": "Plain/simple",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Plain/simple",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          }
+        ],
+        [
+          {
+            "price": "$4.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$4.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Branded box"
+          }
+        ],
+        [
+          {
+            "price": "$8.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$14.99",
+            "appearance": "Plain/simple",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          }
+        ],
+        [
+          {
+            "price": "$14.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          },
+          {
+            "price": "$4.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$4.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          }
+        ],
+        [
+          {
+            "price": "$8.99",
+            "appearance": "Decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Branded box"
+          },
+          {
+            "price": "$8.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$14.99",
+            "appearance": "Decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Basic clear wrap"
+          }
+        ],
+        [
+          {
+            "price": "$4.99",
+            "appearance": "Decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$4.99",
+            "appearance": "Elaborately decorated",
+            "production_method": "Mass-produced",
+            "ingredients": "Contains artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          },
+          {
+            "price": "$14.99",
+            "appearance": "Decorated",
+            "production_method": "Hand-crafted in small batches",
+            "ingredients": "No artificial colors/preservatives",
+            "packaging": "Premium gift-style box"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "attributes": {
+    "price": ["$4.99", "$8.99", "$14.99"],
+    "appearance": ["Plain/simple", "Decorated", "Elaborately decorated"],
+    "production_method": ["Mass-produced", "Hand-crafted in small batches"],
+    "ingredients": ["Contains artificial colors/preservatives", "No artificial colors/preservatives"],
+    "packaging": ["Basic clear wrap", "Branded box", "Premium gift-style box"]
+  },
+  "method": "cbc",
+  "tasks_per_version": 8,
+  "profiles_per_task": 3,
+  "n_versions": 4,
+  "include_none": false,
+  "min_attribute_diff": 2,
+  "seed": 42
+}
